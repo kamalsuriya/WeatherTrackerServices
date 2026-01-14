@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="WeatherApp/WeatherApp.csproj" />
+  <Project Path="WeatherTracker/WeatherTracker.csproj" />
 </Solution>
